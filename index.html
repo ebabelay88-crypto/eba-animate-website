@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section class="banner">
+      <header>
+        <a href="#" class="logo">E-cart</a>
+        <div class="toggle" onclick="toggle();"></div>
+      </header>
+      <ul class="menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Product</a></li>
+        <li><a href="#">Store</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <div class="content">
+        <div class="contentBx">
+          <h2>
+            Present Your <br />
+            awesome product
+          </h2>
+          <p>
+            E-cart is your one-stop online shopping destination. Explore the
+            latest trends, shop for quality products, and enjoy smooth, fast,
+            and secure delivery — all from the comfort of your home.
+          </p>
+          <a href="#">Buy Now</a>
+        </div>
+        <div class="imgBx">
+          <img src="image/headphone.png" />
+        </div>
+      </div>
+      <div class="sci">
+        <li>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+        </li>
+        <li>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+        </li>
+        <li>
+          <a href="#"><i class="bi bi-twitter"></i></a>
+        </li>
+      </div>
+    </section>
+    <script>
+      function toggle() {
+        const toggle = document.querySelector(".toggle");
+        const banner = document.querySelector(".banner");
+        toggle.classList.toggle("active");
+        banner.classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>
